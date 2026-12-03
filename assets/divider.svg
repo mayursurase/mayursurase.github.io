@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="10" viewBox="0 0 1200 10" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#F75C7E"/>
+      <stop offset=".5" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="3" width="1200" height="4" rx="2" fill="url(#g)"/>
+  <circle cy="5" r="5" fill="#fff" opacity=".9">
+    <animate attributeName="cx" values="0;1200" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.9;.9;0" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-label="Tech stack: HTML5, CSS3, JavaScript, jQuery, React, Redux, Bootstrap, PHP, Laravel, CodeIgniter, MySQL, REST APIs, AWS, Linux, Apache, Git, Composer, Stripe">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".08" stop-color="#fff" stop-opacity="1"/>
+      <stop offset=".92" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect width="1200" height="68" fill="url(#fade)"/></mask>
+  </defs>
+  <style>
+    .t { font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #e6edf3; }
+  </style>
+  <g mask="url(#m)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2119 0" dur="35s" repeatCount="indefinite"/>
+      <g>
+      <g transform="translate(0,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#E34F26" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#E34F26"/><text x="34" y="26" class="t">HTML5</text></g>
+      <g transform="translate(107,14)"><rect width="84" height="40" rx="20" fill="#161b22" stroke="#1572B6" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#1572B6"/><text x="34" y="26" class="t">CSS3</text></g>
+      <g transform="translate(205,14)"><rect width="141" height="40" rx="20" fill="#161b22" stroke="#F7DF1E" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F7DF1E"/><text x="34" y="26" class="t">JavaScript</text></g>
+      <g transform="translate(360,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#0769AD" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#0769AD"/><text x="34" y="26" class="t">jQuery</text></g>
+      <g transform="translate(477,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#61DAFB" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#61DAFB"/><text x="34" y="26" class="t">React</text></g>
+      <g transform="translate(584,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#764ABC" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#764ABC"/><text x="34" y="26" class="t">Redux</text></g>
+      <g transform="translate(691,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#7952B3" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#7952B3"/><text x="34" y="26" class="t">Bootstrap</text></g>
+      <g transform="translate(836,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#777BB4" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#777BB4"/><text x="34" y="26" class="t">PHP</text></g>
+      <g transform="translate(924,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#FF2D20" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF2D20"/><text x="34" y="26" class="t">Laravel</text></g>
+      <g transform="translate(1050,14)"><rect width="150" height="40" rx="20" fill="#161b22" stroke="#EF4223" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#EF4223"/><text x="34" y="26" class="t">CodeIgniter</text></g>
+      <g transform="translate(1214,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#4479A1" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#4479A1"/><text x="34" y="26" class="t">MySQL</text></g>
+      <g transform="translate(1321,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#00B4AB" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#00B4AB"/><text x="34" y="26" class="t">REST APIs</text></g>
+      <g transform="translate(1466,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#FF9900" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF9900"/><text x="34" y="26" class="t">AWS</text></g>
+      <g transform="translate(1554,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#FCC624" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FCC624"/><text x="34" y="26" class="t">Linux</text></g>
+      <g transform="translate(1661,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#D22128" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#D22128"/><text x="34" y="26" class="t">Apache</text></g>
+      <g transform="translate(1778,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#F05032" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F05032"/><text x="34" y="26" class="t">Git</text></g>
+      <g transform="translate(1866,14)"><rect width="122" height="40" rx="20" fill="#161b22" stroke="#885630" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#885630"/><text x="34" y="26" class="t">Composer</text></g>
+      <g transform="translate(2002,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#635BFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#635BFF"/><text x="34" y="26" class="t">Stripe</text></g>
+      </g>
+      <g transform="translate(2119,0)">
+      <g transform="translate(0,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#E34F26" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#E34F26"/><text x="34" y="26" class="t">HTML5</text></g>
+      <g transform="translate(107,14)"><rect width="84" height="40" rx="20" fill="#161b22" stroke="#1572B6" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#1572B6"/><text x="34" y="26" class="t">CSS3</text></g>
+      <g transform="translate(205,14)"><rect width="141" height="40" rx="20" fill="#161b22" stroke="#F7DF1E" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F7DF1E"/><text x="34" y="26" class="t">JavaScript</text></g>
+      <g transform="translate(360,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#0769AD" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#0769AD"/><text x="34" y="26" class="t">jQuery</text></g>
+      <g transform="translate(477,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#61DAFB" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#61DAFB"/><text x="34" y="26" class="t">React</text></g>
+      <g transform="translate(584,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#764ABC" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#764ABC"/><text x="34" y="26" class="t">Redux</text></g>
+      <g transform="translate(691,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#7952B3" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#7952B3"/><text x="34" y="26" class="t">Bootstrap</text></g>
+      <g transform="translate(836,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#777BB4" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#777BB4"/><text x="34" y="26" class="t">PHP</text></g>
+      <g transform="translate(924,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#FF2D20" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF2D20"/><text x="34" y="26" class="t">Laravel</text></g>
+      <g transform="translate(1050,14)"><rect width="150" height="40" rx="20" fill="#161b22" stroke="#EF4223" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#EF4223"/><text x="34" y="26" class="t">CodeIgniter</text></g>
+      <g transform="translate(1214,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#4479A1" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#4479A1"/><text x="34" y="26" class="t">MySQL</text></g>
+      <g transform="translate(1321,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#00B4AB" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#00B4AB"/><text x="34" y="26" class="t">REST APIs</text></g>
+      <g transform="translate(1466,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#FF9900" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF9900"/><text x="34" y="26" class="t">AWS</text></g>
+      <g transform="translate(1554,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#FCC624" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FCC624"/><text x="34" y="26" class="t">Linux</text></g>
+      <g transform="translate(1661,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#D22128" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#D22128"/><text x="34" y="26" class="t">Apache</text></g>
+      <g transform="translate(1778,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#F05032" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F05032"/><text x="34" y="26" class="t">Git</text></g>
+      <g transform="translate(1866,14)"><rect width="122" height="40" rx="20" fill="#161b22" stroke="#885630" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#885630"/><text x="34" y="26" class="t">Composer</text></g>
+      <g transform="translate(2002,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#635BFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#635BFF"/><text x="34" y="26" class="t">Stripe</text></g>
+      </g>
+    </g>
+  </g>
+</svg>
