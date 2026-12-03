@@ -1,6 +1,6 @@
 <!-- ===================== HERO ===================== -->
 <p align="center">
-  <img src="./assets/hero.svg" alt="Hi, I'm Mayur Surase — Full Stack Web Developer" width="100%"/>
+  <img src="./assets/hero.svg" alt="Hi, I'm Mayur Surase — Senior Software Developer at HR Neeti" width="100%"/>
 </p>
 
 <p align="center">
@@ -17,18 +17,20 @@
 <h2 align="center">⚡ About Me</h2>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Terminal: whoami — Mayur Surase, Full Stack Web Developer, Pune, India" width="85%"/>
+  <img src="./assets/terminal.svg" alt="Terminal: whoami — Mayur Surase, Senior Software Developer at HR Neeti, Pune" width="85%"/>
 </p>
 
 <table align="center">
 <tr>
 <td valign="top" width="55%">
 
-- 💼 **Full Stack Web Developer** from **Pune, India** 🇮🇳
-- 🔭 Building **web apps, admin tools & payment integrations**
+- 💼 **Senior Software Developer** at **HR Neeti**, Pune, India 🇮🇳
+- 🏢 Building the **HR Neeti** HR platform: workforce planning, talent, performance, leave, attendance & TDS
+- ☁️ Managing **AWS: EC2 instances, S3 storage and RDS databases**
+- 🧰 Daily tools: **Postman, VS Code, Git & GitHub**
 - 🌱 Learning **new technologies, soft skills & coding paradigms**
 - 👯 Open to collaborate on **innovative projects and ideas**
-- 💬 Ask me about **PHP, Laravel, CodeIgniter, React, MySQL, AWS**
+- 💬 Ask me about **PHP, Laravel, CodeIgniter, React, MySQL, AWS (EC2 · S3 · RDS)**
 - 📫 **[surasemayur.4482@gmail.com](mailto:surasemayur.4482@gmail.com)**
 - ⚡ Fun fact: **I once debugged code in my dream and woke up with the solution!**
 
@@ -38,6 +40,15 @@
 </td>
 </tr>
 </table>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<h2 align="center">💼 Experience</h2>
+
+<p align="center">
+  <img src="./assets/experience.svg" alt="Senior Software Developer at HR Neeti, Pune. Modules: Workforce Planning, Talent Acquisition, Talent Management, Performance Management, Appraisals, Increment Management, Employee Documentation, Leave Management, Time &amp; Attendance, TDS Management. Toolkit: AWS EC2, Amazon S3, Amazon RDS, Postman, VS Code, Git." width="100%"/>
+</p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -54,10 +65,19 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="AWS EC2"/>
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3"/>
+  <img src="https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white" alt="Amazon RDS"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter"/>
+</p>
+
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ===================== PROJECTS ===================== -->
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center">🚀 Open-Source Projects</h2>
 
 <p align="center">
   <a href="https://github.com/surasemayur/codeigniter-calendar"><img src="./assets/projects/calendar.svg" width="49%" alt="codeigniter-calendar"/></a>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-label="Tech stack: HTML5, CSS3, JavaScript, jQuery, React, Redux, Bootstrap, PHP, Laravel, CodeIgniter, MySQL, REST APIs, AWS, Linux, Apache, Git, Composer, Stripe">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-label="Tech stack: HTML5, CSS3, JavaScript, jQuery, React, Redux, Bootstrap, PHP, Laravel, CodeIgniter, MySQL, REST APIs, AWS EC2, Amazon S3, Amazon RDS, Linux, Apache, Git, Postman, VS Code, Composer, Stripe">
   <defs>
     <linearGradient id="fade" x1="0" x2="1">
       <stop offset="0" stop-color="#fff" stop-opacity="0"/>
@@ -13,7 +13,7 @@
   </style>
   <g mask="url(#m)">
     <g>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2119 0" dur="35s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2709 0" dur="45s" repeatCount="indefinite"/>
       <g>
       <g transform="translate(0,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#E34F26" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#E34F26"/><text x="34" y="26" class="t">HTML5</text></g>
       <g transform="translate(107,14)"><rect width="84" height="40" rx="20" fill="#161b22" stroke="#1572B6" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#1572B6"/><text x="34" y="26" class="t">CSS3</text></g>
@@ -27,14 +27,18 @@
       <g transform="translate(1050,14)"><rect width="150" height="40" rx="20" fill="#161b22" stroke="#EF4223" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#EF4223"/><text x="34" y="26" class="t">CodeIgniter</text></g>
       <g transform="translate(1214,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#4479A1" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#4479A1"/><text x="34" y="26" class="t">MySQL</text></g>
       <g transform="translate(1321,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#00B4AB" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#00B4AB"/><text x="34" y="26" class="t">REST APIs</text></g>
-      <g transform="translate(1466,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#FF9900" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF9900"/><text x="34" y="26" class="t">AWS</text></g>
-      <g transform="translate(1554,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#FCC624" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FCC624"/><text x="34" y="26" class="t">Linux</text></g>
-      <g transform="translate(1661,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#D22128" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#D22128"/><text x="34" y="26" class="t">Apache</text></g>
-      <g transform="translate(1778,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#F05032" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F05032"/><text x="34" y="26" class="t">Git</text></g>
-      <g transform="translate(1866,14)"><rect width="122" height="40" rx="20" fill="#161b22" stroke="#885630" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#885630"/><text x="34" y="26" class="t">Composer</text></g>
-      <g transform="translate(2002,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#635BFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#635BFF"/><text x="34" y="26" class="t">Stripe</text></g>
+      <g transform="translate(1466,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#FF9900" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF9900"/><text x="34" y="26" class="t">AWS EC2</text></g>
+      <g transform="translate(1592,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#569A31" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#569A31"/><text x="34" y="26" class="t">Amazon S3</text></g>
+      <g transform="translate(1737,14)"><rect width="141" height="40" rx="20" fill="#161b22" stroke="#527FFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#527FFF"/><text x="34" y="26" class="t">Amazon RDS</text></g>
+      <g transform="translate(1892,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#FCC624" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FCC624"/><text x="34" y="26" class="t">Linux</text></g>
+      <g transform="translate(1999,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#D22128" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#D22128"/><text x="34" y="26" class="t">Apache</text></g>
+      <g transform="translate(2116,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#F05032" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F05032"/><text x="34" y="26" class="t">Git</text></g>
+      <g transform="translate(2204,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#FF6C37" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF6C37"/><text x="34" y="26" class="t">Postman</text></g>
+      <g transform="translate(2330,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#007ACC" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#007ACC"/><text x="34" y="26" class="t">VS Code</text></g>
+      <g transform="translate(2456,14)"><rect width="122" height="40" rx="20" fill="#161b22" stroke="#885630" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#885630"/><text x="34" y="26" class="t">Composer</text></g>
+      <g transform="translate(2592,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#635BFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#635BFF"/><text x="34" y="26" class="t">Stripe</text></g>
       </g>
-      <g transform="translate(2119,0)">
+      <g transform="translate(2709,0)">
       <g transform="translate(0,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#E34F26" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#E34F26"/><text x="34" y="26" class="t">HTML5</text></g>
       <g transform="translate(107,14)"><rect width="84" height="40" rx="20" fill="#161b22" stroke="#1572B6" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#1572B6"/><text x="34" y="26" class="t">CSS3</text></g>
       <g transform="translate(205,14)"><rect width="141" height="40" rx="20" fill="#161b22" stroke="#F7DF1E" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F7DF1E"/><text x="34" y="26" class="t">JavaScript</text></g>
@@ -47,12 +51,16 @@
       <g transform="translate(1050,14)"><rect width="150" height="40" rx="20" fill="#161b22" stroke="#EF4223" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#EF4223"/><text x="34" y="26" class="t">CodeIgniter</text></g>
       <g transform="translate(1214,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#4479A1" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#4479A1"/><text x="34" y="26" class="t">MySQL</text></g>
       <g transform="translate(1321,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#00B4AB" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#00B4AB"/><text x="34" y="26" class="t">REST APIs</text></g>
-      <g transform="translate(1466,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#FF9900" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF9900"/><text x="34" y="26" class="t">AWS</text></g>
-      <g transform="translate(1554,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#FCC624" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FCC624"/><text x="34" y="26" class="t">Linux</text></g>
-      <g transform="translate(1661,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#D22128" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#D22128"/><text x="34" y="26" class="t">Apache</text></g>
-      <g transform="translate(1778,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#F05032" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F05032"/><text x="34" y="26" class="t">Git</text></g>
-      <g transform="translate(1866,14)"><rect width="122" height="40" rx="20" fill="#161b22" stroke="#885630" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#885630"/><text x="34" y="26" class="t">Composer</text></g>
-      <g transform="translate(2002,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#635BFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#635BFF"/><text x="34" y="26" class="t">Stripe</text></g>
+      <g transform="translate(1466,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#FF9900" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF9900"/><text x="34" y="26" class="t">AWS EC2</text></g>
+      <g transform="translate(1592,14)"><rect width="131" height="40" rx="20" fill="#161b22" stroke="#569A31" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#569A31"/><text x="34" y="26" class="t">Amazon S3</text></g>
+      <g transform="translate(1737,14)"><rect width="141" height="40" rx="20" fill="#161b22" stroke="#527FFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#527FFF"/><text x="34" y="26" class="t">Amazon RDS</text></g>
+      <g transform="translate(1892,14)"><rect width="93" height="40" rx="20" fill="#161b22" stroke="#FCC624" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FCC624"/><text x="34" y="26" class="t">Linux</text></g>
+      <g transform="translate(1999,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#D22128" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#D22128"/><text x="34" y="26" class="t">Apache</text></g>
+      <g transform="translate(2116,14)"><rect width="74" height="40" rx="20" fill="#161b22" stroke="#F05032" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#F05032"/><text x="34" y="26" class="t">Git</text></g>
+      <g transform="translate(2204,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#FF6C37" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#FF6C37"/><text x="34" y="26" class="t">Postman</text></g>
+      <g transform="translate(2330,14)"><rect width="112" height="40" rx="20" fill="#161b22" stroke="#007ACC" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#007ACC"/><text x="34" y="26" class="t">VS Code</text></g>
+      <g transform="translate(2456,14)"><rect width="122" height="40" rx="20" fill="#161b22" stroke="#885630" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#885630"/><text x="34" y="26" class="t">Composer</text></g>
+      <g transform="translate(2592,14)"><rect width="103" height="40" rx="20" fill="#161b22" stroke="#635BFF" stroke-width="1.5"/><circle cx="20" cy="20" r="6" fill="#635BFF"/><text x="34" y="26" class="t">Stripe</text></g>
       </g>
     </g>
   </g>

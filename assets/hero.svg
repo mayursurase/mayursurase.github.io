@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Hi, I'm Mayur Surase, Full Stack Web Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Hi, I'm Mayur Surase, Senior Software Developer at HR Neeti">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -124,12 +124,12 @@
     <text class="sans name" x="64" y="185">Mayur Surase</text>
 
     <g class="mono">
-      <text class="role r1" x="72" y="240"><tspan class="k">&gt;</tspan> Full Stack Web Developer</text>
+      <text class="role r1" x="72" y="240"><tspan class="k">&gt;</tspan> Senior Software Developer @ HR Neeti</text>
       <text class="role r2" x="72" y="240"><tspan class="k">&gt;</tspan> PHP · Laravel · CodeIgniter</text>
       <text class="role r3" x="72" y="240"><tspan class="k">&gt;</tspan> React · Redux · JavaScript</text>
-      <text class="role r4" x="72" y="240"><tspan class="k">&gt;</tspan> MySQL · AWS · REST APIs</text>
+      <text class="role r4" x="72" y="240"><tspan class="k">&gt;</tspan> AWS · EC2 · S3 · RDS · MySQL</text>
     </g>
-    <text class="sans loc" x="72" y="290">📍 Pune, India  ·  Always learning something new 🚀</text>
+    <text class="sans loc" x="72" y="290">💼 Senior Software Developer  ·  📍 Pune, India  ·  🚀 Building HR Neeti</text>
 
     <!-- moving wave at the bottom -->
     <g opacity=".35">
