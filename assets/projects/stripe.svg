@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="190" viewBox="0 0 440 190" role="img" aria-label="codeigniter-stripe-payment: Stripe payment gateway integration in CodeIgniter 3 with Bootstrap 4">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F75C7E"/>
+      <stop offset=".5" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="2" y="2" width="436" height="186" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .desc  { font-size: 15px; fill: #8b949e; }
+    .lang  { font-size: 13px; fill: #c9d1d9; }
+    .link  { font-size: 13px; fill: #A855F7; }
+    .in    { opacity: 0; animation: in .7s 0.7s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  </style>
+  <g class="in sans">
+    <rect x="2" y="2" width="436" height="186" rx="16" fill="#0d1117"/>
+    <g clip-path="url(#c)">
+      <rect y="0" width="160" height="190" fill="url(#shine)" transform="skewX(-20)">
+        <animate attributeName="x" values="-200;640" dur="3.5s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="2" y="2" width="436" height="186" rx="16" fill="none" stroke="url(#b)" stroke-width="2.5"/>
+    <text x="28" y="48" class="title">💳 codeigniter-stripe-payment</text>
+    <text x="28" y="86" class="desc">Stripe payment gateway integration in</text>
+    <text x="28" y="110" class="desc">CodeIgniter 3 with Bootstrap 4</text>
+    <g transform="translate(28,162)">
+      <circle cx="6" cy="-5" r="6" fill="#777BB4"><animate attributeName="r" values="6;8;6" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+      <text x="20" y="0" class="lang">PHP</text>
+    </g>
+    <g transform="translate(91.9,162)">
+      <circle cx="6" cy="-5" r="6" fill="#635BFF"><animate attributeName="r" values="6;8;6" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+      <text x="20" y="0" class="lang">Stripe</text>
+    </g>
+    <g transform="translate(177.7,162)">
+      <circle cx="6" cy="-5" r="6" fill="#7952B3"><animate attributeName="r" values="6;8;6" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <text x="20" y="0" class="lang">Bootstrap</text>
+    </g>
+    <text x="412" y="48" text-anchor="end" class="link">↗</text>
+  </g>
+</svg>
