@@ -95,25 +95,41 @@
 <h2 align="center">📊 GitHub Activity</h2>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayursurase&theme=radical" alt="Profile details" width="100%"/>
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mayursurase&theme=radical" alt="GitHub stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mayursurase&theme=radical" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mayursurase&theme=radical&hide_border=true" alt="GitHub streak"/>
+  <img src="./assets/pulse.svg" alt="" width="100%"/>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayursurase/mayursurase.github.io/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mayursurase/mayursurase.github.io/output/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/mayursurase/mayursurase.github.io/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayursurase/mayursurase.github.io/output/snake-neon-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mayursurase/mayursurase.github.io/output/snake-neon-light.svg"/>
+    <img src="https://raw.githubusercontent.com/mayursurase/mayursurase.github.io/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph" width="100%"/>
   </picture>
 </p>
+<p align="center"><sub>🐍 Regenerated every 6 hours from my contribution graph</sub></p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mayursurase&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mayursurase&theme=radical" alt="GitHub stats" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayursurase&theme=radical" alt="Contribution timeline" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mayursurase&theme=radical&utcOffset=5.5" alt="Commits by hour (IST)" width="32%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mayursurase&theme=radical" alt="Most commit language" width="32%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mayursurase&theme=radical" alt="Repos per language" width="32%"/>
+</p>
+
+<h3 align="center">⚡ Recent Activity</h3>
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<p align="center"><sub>🔄 Updated automatically every 6 hours</sub></p>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
