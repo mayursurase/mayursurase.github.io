@@ -24,7 +24,7 @@
 <tr>
 <td valign="top" width="55%">
 
-- 💼 **Senior Software Developer** at **HR Neeti**, Pune, India 🇮🇳
+- 💼 **Senior Software Developer** at **HR Neeti**, Pune, India 🇮🇳 (previously at **One97 Communications Limited**)
 - 🏢 Building the **HR Neeti** HR platform: workforce planning, talent, performance, leave, attendance & TDS
 - ☁️ Managing **AWS: EC2 instances, S3 storage and RDS databases**
 - 🧰 Daily tools: **Postman, VS Code, Git & GitHub**
@@ -47,7 +47,7 @@
 <h2 align="center">💼 Experience</h2>
 
 <p align="center">
-  <img src="./assets/experience.svg" alt="Senior Software Developer at HR Neeti, Pune. Modules: Workforce Planning, Talent Acquisition, Talent Management, Performance Management, Appraisals, Increment Management, Employee Documentation, Leave Management, Time &amp; Attendance, TDS Management. Toolkit: AWS EC2, Amazon S3, Amazon RDS, Postman, VS Code, Git." width="100%"/>
+  <img src="./assets/experience.svg" alt="Senior Software Developer at HR Neeti, Pune. Previously at One97 Communications Limited. HR Neeti modules: Workforce Planning, Talent Acquisition, Talent Management, Performance Management, Appraisals, Increment Management, Employee Documentation, Leave Management, Time &amp; Attendance, TDS Management. Toolkit: AWS EC2, Amazon S3, Amazon RDS, Postman, VS Code, Git." width="100%"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>

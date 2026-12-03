@@ -121,9 +121,10 @@ def chips(items, y, start, color_of, cls, maxw=1110, x0=60):
 mod_chips, mrows = chips(modules, 196, 1.2, lambda m: (m, "#A855F7"), "ct")
 ty = 196 + (mrows+1)*44 + 50
 tool_chips, trows = chips(tools, ty, 1.2 + len(modules)*0.18, lambda t: t, "ct")
-H = ty + (trows+1)*44 + 30
+py = ty + (trows+1)*44 + 50   # 'Previously' entry
+H = py + 70
 
-exp = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{H}" viewBox="0 0 1200 {H}" role="img" aria-label="Experience: Senior Software Developer at HR Neeti, Pune. Works on {esc(', '.join(modules))}. Tools: {esc(', '.join(t for t,_ in tools))}.">
+exp = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{H}" viewBox="0 0 1200 {H}" role="img" aria-label="Experience: Senior Software Developer at HR Neeti, Pune. Previously at One97 Communications Limited. Works on {esc(', '.join(modules))}. Tools: {esc(', '.join(t for t,_ in tools))}.">
   <defs>
     <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#F75C7E"/><stop offset=".5" stop-color="#A855F7"/><stop offset="1" stop-color="#38BDF8"/>
@@ -178,6 +179,14 @@ exp = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{H}" view
 
     <g class="in" style="animation-delay:1.2s"><text x="60" y="{ty-20}" class="h">DAILY TOOLKIT</text></g>
     {chr(10).join("    "+c for c in tool_chips)}
+
+    <!-- previous role -->
+    <line x1="60" y1="{py-28}" x2="1160" y2="{py-28}" stroke="#30363d" stroke-dasharray="4 6"/>
+    <circle cx="34" cy="{py+4}" r="7" fill="#0d1117" stroke="#8b949e" stroke-width="2"/>
+    <g class="in" style="animation-delay:2.6s">
+      <text x="60" y="{py+12}" class="h">PREVIOUSLY</text>
+      <text x="190" y="{py+12}" class="co">One97 Communications Limited</text>
+    </g>
   </g>
 </svg>
 '''
